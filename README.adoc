@@ -1,0 +1,33 @@
+= U-Space -> UTM Integration Pipeline
+:toc:
+:toclevels: 3
+
+This application uses Kafka and Camel to perform data transformations and segregating messages into topics for consumers to retrieve.
+
+The stateless producer application just maps messages from U-Space to UTM, and publishes them to a topic owned by the Flight ID. Kafka (contrary to RabbitMQ or ActiveMQ) enables administrators with the ability to persist messages even after they are consumed.
+
+== Asynchronous Messaging Patterns
+=== Producer-Consumer Patterns
+==== Point-to-Point (P2P) <- 1:1
+==== Pub/Sub
+
+== What is Camel?
+=== Camel Capabilities (& EIP implementations)
+==== Routers
+==== Filters
+==== Message Translation
+=== Routing Patterns
+==== Recipient list
+==== Scatter-Gather
+==== Message Splitter
+==== Message Aggregation
+=== Message Guaranteeing/Reliability
+==== Dead letter queue
+==== Retry
+==== Circuit breaking
+=== Event Driven Messaging
+==== Dead letter queue
+
+=== Usage in this application
+
+== What is Kafka?

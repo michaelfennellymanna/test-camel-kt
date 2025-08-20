@@ -1,0 +1,111 @@
+{
+  "lockfile_version": "1",
+  "packages": {
+    "github:NixOS/nixpkgs/nixpkgs-unstable": {
+      "resolved": "github:NixOS/nixpkgs/97eb7ee0da337d385ab015a23e15022c865be75c?lastModified=1755577059&narHash=sha256-5hYhxIpco8xR%2BIpP3uU56%2B4%2BBw7mf7EMyxS%2FHqUYHQY%3D"
+    },
+    "gradle@latest": {
+      "last_modified": "2025-07-28T17:09:23Z",
+      "plugin_version": "0.0.1",
+      "resolved": "github:NixOS/nixpkgs/648f70160c03151bc2121d179291337ad6bc564b#gradle",
+      "source": "devbox-search",
+      "version": "8.14.3",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/3mwhmdssv0kqh9p2gdngc7gmn2hv32yg-gradle-8.14.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/3mwhmdssv0kqh9p2gdngc7gmn2hv32yg-gradle-8.14.3"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/j5plii72bhk6r9lqqf94mdmis7mgvllq-gradle-8.14.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/j5plii72bhk6r9lqqf94mdmis7mgvllq-gradle-8.14.3"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/sxaid97bifs208zxvxlscyklg0ldh8iv-gradle-8.14.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/sxaid97bifs208zxvxlscyklg0ldh8iv-gradle-8.14.3"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/hdjbayq8yk2rmk3i5ld34ncgc8c6y8hc-gradle-8.14.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/hdjbayq8yk2rmk3i5ld34ncgc8c6y8hc-gradle-8.14.3"
+        }
+      }
+    },
+    "kotlin@latest": {
+      "last_modified": "2025-07-28T17:09:23Z",
+      "resolved": "github:NixOS/nixpkgs/648f70160c03151bc2121d179291337ad6bc564b#kotlin",
+      "source": "devbox-search",
+      "version": "2.2.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/w7lkd3p9rbbhim6qj52j1b1mr8vhang7-kotlin-2.2.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/w7lkd3p9rbbhim6qj52j1b1mr8vhang7-kotlin-2.2.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/4r64j8irniw0cbqqwz2ky9qhhd6x1d2j-kotlin-2.2.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/4r64j8irniw0cbqqwz2ky9qhhd6x1d2j-kotlin-2.2.0"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/5pxnxa9sl1h3dwnyldz3sval11l2rj2a-kotlin-2.2.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/5pxnxa9sl1h3dwnyldz3sval11l2rj2a-kotlin-2.2.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/cn9m4r1s5zrba3krpjci5vg113cd4w75-kotlin-2.2.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/cn9m4r1s5zrba3krpjci5vg113cd4w75-kotlin-2.2.0"
+        }
+      }
+    },
+    "openjdk@17": {
+      "last_modified": "2022-11-21T15:52:25Z",
+      "resolved": "github:NixOS/nixpkgs/6b5019a48f876f3288efc626fa8b70ad0c64eb46#openjdk",
+      "source": "devbox-search",
+      "version": "17.0.3"
+    }
+  }
+}
